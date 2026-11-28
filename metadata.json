@@ -1,0 +1,6 @@
+{
+  "name": "VistaPrint India — Custom Business Printing & Design Studio",
+  "description": "Custom business printing, visiting cards, corporate apparel, stationery, signage, and live interactive template design studio for Indian businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
